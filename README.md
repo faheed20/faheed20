@@ -1,16 +1,15 @@
-## Hi there 👋
+# Hi, I'm Faheed Baba Shaik
 
-<!--
-**faheed20/faheed20** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Welcome to my GitHub profile.
 
-Here are some ideas to get you started:
+## Projects
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- **Business Tracker** — a mobile-first project for managing customers, stock, billing and employees, with WhatsApp billing.
+- **UPSC Current Affairs Tracker** — a project for organising and revising UPSC current affairs.
+
+## Interests
+
+- Building practical, mobile-first tools for small businesses
+- Customer, stock, billing and employee management
+- WhatsApp-based billing workflows
+- UPSC preparation and current affairs tracking
